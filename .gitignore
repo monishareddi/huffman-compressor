@@ -1,0 +1,17 @@
+build/
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+huffman
+test_huffman
+bench_huffman
+
+*.huf
+*.out
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
